@@ -48,3 +48,5 @@ python FanModels.py --case 0011001212201220 --centers --timeout-ms 10000
 Omit --forks to generate every grid. Use --base-only to omit the unused ninth point of an overlap case and its dependent constraints. Both encodings enforce general position, all marked and forbidden cells, absence of internal edges in the three colors, and a shared-side collision within each complete block. The radius variables are positive and strictly increasing. The apex is the origin and a chosen site is (1,0) by similarity. For the overlap cases a reflection fixes the orientation. The extra midpoint, orthogonality and fourth-radius equations help expose consequences to the solver.
 
 The solver sees the local nine sites only. It does not impose the full counterexample predicate or reconstruct the two marked sites. A satisfying assignment would still need an extension. An unknown result excludes nothing. The Python classifier, search and SMT-LIB export are outside the Lean verification boundary.
+
+See [FanElimination.md](FanElimination.md) for the symbolic reduction and the computational exclusion of three overlap grids.
