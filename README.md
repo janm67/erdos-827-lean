@@ -1,0 +1,51 @@
+# Erdős 827 in Lean 4
+
+This repository studies the five-point case of [Erdős problem 827](https://www.erdosproblems.com/827). Can one select five points from 37 in general position so that their ten triangles have pairwise distinct circumradii?
+
+**Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
+
+## Reproduce the proofs
+
+Use Lean 4.33.1 with Std. The repository pins this version for elan. No Mathlib checkout or external solver is needed.
+
+```sh
+lean --version
+sh check.sh
+```
+
+To check a single result, run its file directly, for example `lean -j1 CrossRows.lean`. The four files are standalone developments. Run them separately because several reuse declaration names. The larger checks may take several minutes. The script runs them sequentially and fails on compiler errors or a reported dependency on `sorryAx`.
+
+## Where to start
+
+| File | What it proves |
+| --- | --- |
+| [RadiusCross.lean](RadiusCross.lean) | The main development, from geometric constraints through the exact count of matches in 364 tests |
+| [RoundDesign.lean](RoundDesign.lean) | A binary weight design and an obstruction for an encoded cyclic packing problem |
+| [PairRows.lean](PairRows.lean) | Each anchor pair separately admits a local assignment under the round-robin rules |
+| [CrossRows.lean](CrossRows.lean) | Explicit failed assignments, a midpoint restriction and a lower bound of three changed rows for repairing the displayed example |
+
+The main file collects successive stages. Its introductory notes run from the latest stage back to the earliest. Historical filenames in those notes refer to earlier snapshots whose proofs are included in the cumulative file. Search for theorem names to jump to their declarations.
+
+## The geometric argument
+
+`Sites827.Config` represents 37 labeled points. Its hypotheses include distinct points, nonzero squared distances, no three collinear and no four concyclic. The development uses squared radii. Individual results state their field and order assumptions explicitly. `Config.Counter` says every five distinct sites contain two different triangles with equal squared radius.
+
+Two sites form an active pair if they can complete the same side to two triangles of equal radius. An independent set contains no active pair. Under the ordered-field hypotheses, `Apex.independent18` bounds its size by 18 in a counterexample. The following counts are conditional on having such a set of size **exactly 18**.
+
+1. `Rigid.uniqueCollision` establishes uniqueness of the equal-radius pair on five sites up to the symmetries of a collision. Each of the 17 radius classes misses a perfect matching of sides.
+2. On a four-set $U$, a vertex is blocked if its partner in the missing matching for the opposite triangle lies in $U$. Write $B(U)$ for the number of blocked vertices.
+3. Fix a face $abc$ of $U$. Each outside site $x$ supplies three radii from $abx$, $acx$ and $bcx$. For two outsiders $x,y$, compare the radii using different sides. Of the six comparisons, at most one is an equality by `Cross.crossCap`.
+4. Before excluding the fourth vertex, there are 15 outsiders and exactly 42 matching unordered pairs. `Cross.fortyTwo` counts both orders. `Cross.faceScore` identifies the adjusted count for the 14 outsiders of the four-set.
+5. The four faces give $4\binom{14}{2}=364$ tests. By `Cross.total364`, exactly $144+2B(U)$ have a visible equality. This identity allows arbitrary missing matchings.
+
+## Scope of the experiments
+
+The finite model labels pairs using addition modulo 17 and a distinguished eighteenth site. It prescribes particular zero-weight four-sets. The general argument does not force that model. In `CrossRows.lean`, `Round18.SixRows.atLeastThree` concerns the distance from one explicit six-row assignment. It leaves open whether a different assignment can pass all tests. The model tables are embedded directly in Lean for kernel checking.
+
+An open direction is to characterize how the collision graphs for different triangles overlap and whether they can coexist in the geometric setting.
+
+## Related work and provenance
+
+This is an AI-assisted research development maintained by [janm67](https://github.com/janm67). The Lean statements and their hypotheses specify what has been checked. No priority claim is made. Related formalizations in [Left to Solve](https://github.com/lefttosolve2/open-math-agents) include [a reduction](https://github.com/lefttosolve2/open-math-agents/pull/229856) and [a proof of a subproblem](https://github.com/lefttosolve2/open-math-agents/pull/260483). This repository is independent of those submissions.
+
+An earlier conditional argument in the main file discusses [Pinchasi's theorem on unit circles](https://doi.org/10.1007/s00454-002-2892-3). The required input is explicit in that argument. The paper itself is not formalized here.
