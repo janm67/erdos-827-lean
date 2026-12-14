@@ -6,6 +6,8 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 ## Nearly universal radii
 
+[The local obstruction at eight](AnchorEight.md) leaves **5, 6 or 7** as the possible smaller parity class sizes among 34 full sites. [AnchorEight.lean](AnchorEight.lean) checks the local pair counting and contradiction from explicit hypotheses.
+
 [The external sites and the smaller parity class](ExternalBudget.md) narrows the range to **5 through 8** by weighting minority pairs in an enclosing disk. [ExternalBudget.lean](ExternalBudget.lean) checks the scalar inequalities and the remaining aggregate examples. The geometric steps are written proofs.
 
 [Parity with missing sides](ParityDefect.md) proves that in any 34 fully repeated sites the smaller parity class has size 5 through 10. [ParityDefect.lean](ParityDefect.lean) checks the scalar argument and gives witnesses for the remaining sizes in a counting relaxation. See the note for reproduction commands and the remaining geometric steps.
