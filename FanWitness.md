@@ -54,3 +54,5 @@ The radius formulas imply that CTB requires $pq>0$ and $|p|>|q|$. TBC requires $
 $$4(T-1)(p^2-q^2)(pq+T)\,[pq(p^2-pq+q^2-2H-2)+T^2].$$
 
 When $s=-pq>T$, the expression multiplying pq in the brackets is at least $3s-2H-2>T$, making the brackets negative. This gives the TBC magnitude restriction. Numerical searches in these two regions did not yield certified examples. Neither order has been excluded.
+
+[Five-set coverage](FanCoverage.md) now forces both rainbow subsets for every realization of this grid. The two open orders in the table concern local realizability only.
