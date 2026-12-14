@@ -81,4 +81,4 @@ $$\frac{N(a)N(b)N(a-b)}{-4H(a_0b_1-a_1b_0)^2},\qquad N(a)=a_0^2-Ha_1^2.$$
 
 Every denominator is checked invertible. This calculation reduces rational functions in p,q,H,m, so it works even if H is a square in the residue field. Equality of any two original squared radii would give equality after reduction. The verifier finds ten distinct residues for each five-set, thereby excluding all 45 possible equalities in each set at once. It repeats every modular certificate with a second prime.
 
-The three earlier TCBT exclusions and these six TCBB exclusions leave six one-hole cases among the 15 overlaps. No other grids or the full Erdős problem are settled by this calculation.
+The [one-hole argument](FanHole.md) covers the six remaining grids among the 15 overlaps. No other grids or the full Erdős problem are settled by this calculation.

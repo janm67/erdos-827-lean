@@ -1,12 +1,12 @@
 # Eliminating coordinates in the 15 overlapping grids
 
-The local conditions in [FanPolynomial.md](FanPolynomial.md) exclude three of the 15 ordered overlap grids by exact symbolic computation. A [follow-up computation](FanWitness.md) realizes four of the six TCBB grids locally. [Five-set coverage](FanCoverage.md) excludes all six TCBB orders from a counterexample. Six one-hole grids remain undecided. The count concerns the list in FanCases.txt only. The argument requires both internal four-site collisions and general position (distinct sites, no three collinear, no four concyclic).
+The local conditions in [FanPolynomial.md](FanPolynomial.md) exclude three of the 15 ordered overlap grids by exact symbolic computation. A [follow-up computation](FanWitness.md) realizes four of the six TCBB grids locally. [Five-set coverage](FanCoverage.md) excludes all six TCBB orders from a counterexample. [The one-hole test](FanHole.md) excludes the remaining six orders under the same coverage hypothesis. The count concerns the list in FanCases.txt only. The argument requires both internal four-site collisions and general position (distinct sites, no three collinear, no four concyclic).
 
 | Fourth row, up to the symmetries below | Count | Result |
 |---|---:|---|
 | A, T C B T | 3 | Excluded |
-| B, T C B B | 6 | Two simultaneous projected equations plus compatibility tests |
-| C, T C B ? | 6 | Either of two projected equations plus compatibility tests |
+| B, T C B B | 6 | [Excluded under five-set coverage](FanCoverage.md) |
+| C, T C B ? | 6 | [Excluded under five-set coverage](FanHole.md) |
 
 The excluded row-major codes are `0011001212201221`, `0011002212022211` and `0011010222002211`.
 
@@ -85,4 +85,4 @@ Y,U,V denote the equations for y at C and u,v at B, respectively. All are quadra
 * C needs YU if u carries B, or YV if v carries B. The missing cell must eventually avoid all three colors.
 * Both need one row and one column collision. The export includes the original reduced equations, seven row factors, six column factors, and the corresponding Yrow resultants in m and YUcol and YVcol resultants in H. Array indices preserve the associated collision choice. Polynomial strings use ^ for exponentiation.
 
-Projections can introduce spurious roots. A next test is to fix a column factor and use both bivariate projections for B, then lift candidates to common H and m and check the row factors, radius ordering, general position and forbidden cells. No existence conclusion follows from the projections alone.
+Projections can introduce spurious roots. See [FanCoverage.md](FanCoverage.md) and [FanHole.md](FanHole.md) for the subsequent coverage tests.
