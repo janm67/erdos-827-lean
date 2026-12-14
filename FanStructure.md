@@ -2,7 +2,7 @@
 
 **Result.** Each of the 609 remaining full grids needs at least 14 additional equal-radius triangle pairs. Each of the 1,970 one-hole grids needs at least 16. In 2,175 of the 2,579 grids the lower bound is at least 18. The smallest bound in either category forces a Steiner quadruple system on the eight block sites.
 
-These are necessary conditions under five-set coverage. They do not by themselves eliminate any grid. The minima computed by SAT are exact for a covering problem that forgets the coordinates. Geometric attainability remains open.
+These are necessary conditions under five-set coverage. They do not by themselves eliminate any grid. The minima computed by SAT are exact for a covering problem that forgets the coordinates. [Six asymmetric examples](FanAsymmetric.md) attain the eight-site minimum of 12 mixed pairs. Geometric attainability of the grid bounds with a ninth site remains open.
 
 ## Counting convention
 

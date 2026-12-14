@@ -1,6 +1,6 @@
 # A planar Steiner quadruple system of equal circumradii
 
-**Yes for the exact set of four-site supports.** Eight points in general position can have shared-side equal-radius collisions on exactly the 14 blocks of S(3,4,8). The construction below attains the smallest possible number of shared-side collisions among centrally symmetric realizations. It does not attain the 12 mixed pairs in [the minimum-cover argument](FanStructure.md). Attainability of that tighter condition without central symmetry remains open.
+**Yes for the exact set of four-site supports.** Eight points in general position can have shared-side equal-radius collisions on exactly the 14 blocks of S(3,4,8). The construction below attains the smallest possible number of shared-side collisions among centrally symmetric realizations. It does not attain the 12 mixed pairs in [the minimum-cover argument](FanStructure.md). [Six asymmetric examples](FanAsymmetric.md) attain that tighter condition.
 
 ## Integer witness
 
