@@ -80,3 +80,5 @@ python FanStructure.py --jobs 4
 ```
 
 The optional --summary-only flag rebuilds the table without verifying lower bounds or exhaustive tight-case claims. Use the full run to check the results.
+
+[An integer realization](FanSteiner.md) has precisely the 14 Steiner collision supports. Central symmetry forces extra pairs, and these coordinates cannot be extended to a marked grid.
