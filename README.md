@@ -4,6 +4,15 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Global collision count
+
+[The global deficit and the universal radius](GlobalBudget.md) gives a written geometric proof that a counterexample needs at least 5,219 side–radius collisions. [GlobalBudget.lean](GlobalBudget.lean) checks the deficit conversion, conditional reduction and several inequalities. The geometric proof is only partially formalized. To check this extension separately from the original suite, run
+
+```sh
+lean -o RadiusCross.olean RadiusCross.lean
+LEAN_PATH=. lean GlobalBudget.lean
+```
+
 ## Reproduce the proofs
 
 Use Lean 4.33.1 with Std. The repository pins this version for elan. No Mathlib checkout or external solver is needed.
@@ -13,7 +22,7 @@ lean --version
 sh check.sh
 ```
 
-To check a single result, run its file directly, for example `lean -j1 CrossRows.lean`. The four files are standalone developments. Run them separately because several reuse declaration names. The larger checks may take several minutes. The script runs them sequentially and fails on compiler errors or a reported dependency on `sorryAx`.
+To check a single result, run its file directly, for example `lean -j1 CrossRows.lean`. The four files in check.sh are standalone developments. Run them separately because several reuse declaration names. The larger checks may take several minutes. The script runs them sequentially and fails on compiler errors or a reported dependency on `sorryAx`.
 
 ## Where to start
 
