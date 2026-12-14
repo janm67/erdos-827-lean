@@ -1,6 +1,6 @@
 # Eliminating coordinates in the 15 overlapping grids
 
-The local conditions in [FanPolynomial.md](FanPolynomial.md) exclude three of the 15 ordered overlap grids by exact symbolic computation. The other twelve remain open. The count concerns the list in FanCases.txt only. The argument requires both internal four-site collisions and general position (distinct sites, no three collinear, no four concyclic).
+The local conditions in [FanPolynomial.md](FanPolynomial.md) exclude three of the 15 ordered overlap grids by exact symbolic computation. A [follow-up computation](FanWitness.md) realizes four of the six TCBB grids locally. Two TCBB and six one-hole grids remain undecided. The count concerns the list in FanCases.txt only. The argument requires both internal four-site collisions and general position (distinct sites, no three collinear, no four concyclic).
 
 | Fourth row, up to the symmetries below | Count | Result |
 |---|---:|---|
