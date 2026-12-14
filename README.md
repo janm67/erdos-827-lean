@@ -4,7 +4,13 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
-## Nearly universal radii
+## At most 32 full sites and at least 5,221 collisions
+
+[Counting circumcenters on full sites](Centers.md) gives a written proof that at any fixed radius at most 32 sites can have two completions on every incident side. This rules out the three-single-side triangle and all the earlier parity cases on 34 full sites. [Centers.lean](Centers.lean) checks the main inequalities and local counting steps.
+
+[BeyondPeak.lean](BeyondPeak.lean) proves that a counterexample requires **at least 5,221 side–radius collisions** under two explicit pattern exclusions supplied by the written geometry. See [verification](Centers.md#verification) for the commands and the remaining formalization gap.
+
+## Earlier steps on nearly universal radii
 
 [The local obstruction at eight](AnchorEight.md) leaves **5, 6 or 7** as the possible smaller parity class sizes among 34 full sites. [AnchorEight.lean](AnchorEight.lean) checks the local pair counting and contradiction from explicit hypotheses.
 
@@ -12,7 +18,7 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 [Parity with missing sides](ParityDefect.md) proves that in any 34 fully repeated sites the smaller parity class has size 5 through 10. [ParityDefect.lean](ParityDefect.lean) checks the scalar argument and gives witnesses for the remaining sizes in a counting relaxation. See the note for reproduction commands and the remaining geometric steps.
 
-## Global collision count
+## Earlier global collision count
 
 [The global deficit and the universal radius](GlobalBudget.md) gives a written geometric proof that a counterexample needs at least 5,219 side–radius collisions. [GlobalBudget.lean](GlobalBudget.lean) checks the deficit conversion, conditional reduction and several inequalities. The geometric proof is only partially formalized. To check this extension separately from the original suite, run
 
