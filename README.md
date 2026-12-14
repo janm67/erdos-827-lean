@@ -4,6 +4,12 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Five radii and seven common full sites
+
+[The simultaneous condition at 5,221 collisions](FiveRadii.md) strengthens the previous one-radius result. A counterexample at this count needs five distinct radii with 31 full sites each, sharing at least seven full sites. [FiveRadii.lean](FiveRadii.lean) proves this from the geometric cap.
+
+The six external sites can support at most eight triangles of that radius in the six-cycle case and six in the two-triangle case. [SixSites.lean](SixSites.lean) checks the count and symmetry deductions. [SixSites.py](SixSites.py) verifies sharp local examples for both graphs using exact arithmetic. Extending them to 31 full sites remains open.
+
 ## At most 31 full sites
 
 [The fixed-radius bound and the 5,221 endpoint](CoreMoments.md) gives a written proof using nine exact linear certificates. At 31 full sites the smaller parity class must have size 9 through 13. At exactly 5,221 collisions a counterexample requires a radius with six single sides forming a six-cycle or two disjoint triangles.
