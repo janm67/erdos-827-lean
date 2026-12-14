@@ -4,7 +4,13 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
-## At most 32 full sites and at least 5,221 collisions
+## At most 31 full sites
+
+[The fixed-radius bound and the 5,221 endpoint](CoreMoments.md) gives a written proof using nine exact linear certificates. At 31 full sites the smaller parity class must have size 9 through 13. At exactly 5,221 collisions a counterexample requires a radius with six single sides forming a six-cycle or two disjoint triangles.
+
+[MomentChecks.lean](MomentChecks.lean) checks the linear contradictions. [CoreRanges.lean](CoreRanges.lean) checks supporting estimates. [Peak31.lean](Peak31.lean) proves the endpoint restriction from the full-site cap. See [reproduction and limits](CoreMoments.md#reproduction-and-limits) for verification commands and the remaining geometric steps.
+
+## Earlier bound of 32 full sites and at least 5,221 collisions
 
 [Counting circumcenters on full sites](Centers.md) gives a written proof that at any fixed radius at most 32 sites can have two completions on every incident side. This rules out the three-single-side triangle and all the earlier parity cases on 34 full sites. [Centers.lean](Centers.lean) checks the main inequalities and local counting steps.
 
