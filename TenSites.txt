@@ -1,0 +1,45 @@
+Prime 1000000009 parameters (1427, 31513, 13711, 409) projection (137, 173)
+Example, admissible fifth squared parameters 23
+Neighborhood 19 edges, private counts [2, 2, 2, 2]
+Neighborhood 21 edges, private counts [2, 2, 2, 3]
+Neighborhood 23 edges, private counts [3, 3, 2, 2]
+Neighborhood 25 edges, private counts [3, 2, 3, 3]
+Neighborhood 27 edges, private counts [3, 3, 3, 3]
+Example 8 sites, 56 five-sets, all with repeats
+Example 9 sites, 126 five-sets, all with repeats
+Example 10 sites, 252 five-sets, all with repeats
+Pairs by number of three-site choices giving a repeat {0: 375, 1: 144, 2: 6, 3: 36}
+Sign masks 0 15 product degree 8616 running gcd degree 8616
+Sign masks 3 12 product degree 8616 running gcd degree 210
+Sign masks 5 10 product degree 8616 running gcd degree 8
+Sign masks 6 9 product degree 8616 running gcd degree 0
+Prime 998244353 parameters (991, 12071, 3517, 8231) projection (271, 379)
+Example, admissible fifth squared parameters 23
+Neighborhood 19 edges, private counts [2, 2, 2, 2]
+Neighborhood 21 edges, private counts [2, 2, 2, 3]
+Neighborhood 23 edges, private counts [3, 3, 2, 2]
+Neighborhood 25 edges, private counts [3, 2, 3, 3]
+Neighborhood 27 edges, private counts [3, 3, 3, 3]
+Example 8 sites, 56 five-sets, all with repeats
+Example 9 sites, 126 five-sets, all with repeats
+Example 10 sites, 252 five-sets, all with repeats
+Pairs by number of three-site choices giving a repeat {0: 375, 1: 144, 2: 6, 3: 36}
+Sign masks 0 15 product degree 8616 running gcd degree 8616
+Sign masks 3 12 product degree 8616 running gcd degree 210
+Sign masks 5 10 product degree 8616 running gcd degree 8
+Sign masks 6 9 product degree 8616 running gcd degree 0
+Prime 1000000009 parameters (291087696, 369428346, 257526493, 307856955) projection (137, 173)
+Example, admissible fifth squared parameters 23
+Neighborhood 19 edges, private counts [2, 2, 2, 2]
+Neighborhood 21 edges, private counts [2, 2, 2, 3]
+Neighborhood 23 edges, private counts [3, 3, 2, 2]
+Neighborhood 25 edges, private counts [3, 2, 3, 3]
+Neighborhood 27 edges, private counts [3, 3, 3, 3]
+Example 8 sites, 56 five-sets, all with repeats
+Example 9 sites, 126 five-sets, all with repeats
+Example 10 sites, 252 five-sets, all with repeats
+Pairs by number of three-site choices giving a repeat {0: 375, 1: 144, 2: 6, 3: 36}
+Sign masks 0 15 product degree 8616 running gcd degree 8616
+Sign masks 3 12 product degree 8616 running gcd degree 210
+Sign masks 5 10 product degree 8616 running gcd degree 8
+Sign masks 6 9 product degree 8616 running gcd degree 0

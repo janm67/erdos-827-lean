@@ -4,6 +4,12 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Four parameters attained on eight, nine and ten sites
+
+[The ten-site construction](TenSites.md) attains the upper bound below for all three sizes. On the rectangular hyperbola $xy=1$, take both signs of four independent parameters. All possible additions lie on that same curve. The possible ninth sites form 19, 21, 23, 25 or 27 opposite pairs. Each ninth site admits exactly its opposite as a tenth, and no eleventh site is possible. An exact algebraic example has 23 pairs of extensions. More generally, 11 or more sites on any one rectangular hyperbola with no rainbow five have shape rank at most three.
+
+[TenSites.lean](TenSites.lean) checks supporting algebra and five-site coverage. [TenSites.py](TenSites.py) verifies the finite-field calculations. [TenSites.txt](TenSites.txt) records both independent-parameter samples and the exact example. The rank-four question for eleven sites in the general plane remains open in this work.
+
 ## Four parameters from eight sites onward
 
 [The seven-site extension theorem](SevenExtension.md) gives a family of seven sites with five independent shape parameters. From eight sites onward, every configuration with no rainbow five has at most **four** independent parameters after normalization. The earlier cyclic six-site family itself cannot extend to seven at full rank. For 37 sites the four-parameter bound applies at every collision count, and at 5,221 collisions even the five normalized squared radii must be algebraically dependent.
