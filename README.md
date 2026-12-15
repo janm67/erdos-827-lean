@@ -4,6 +4,12 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## An independent quartet and a five-site limit on its hyperbola
+
+[The new extension argument](TwoPairs.md) shows that every set of shape rank four with no rainbow five contains a quartet of shape rank four. Each such quartet determines a unique rectangular hyperbola. **If six sites lie on this curve, the entire set has at most ten sites**, including any points off the curve. This covers two complete opposite pairs with two singles and one complete pair with four singles. The [equal-radius test](TwoPairs.md#8-a-test-using-just-equal-radii) expresses a consequence using only triangle comparisons.
+
+[TwoPairs.lean](TwoPairs.lean) checks supporting algebra and deductions. [TwoPairs.py](TwoPairs.py) uses [SevenExtension.py](SevenExtension.py) for exact calculations with two primes. [TwoPairs.txt](TwoPairs.txt) records both runs. The general rank-four case at eleven sites remains open.
+
 ## Four parameters attained on eight, nine and ten sites
 
 [The ten-site construction](TenSites.md) attains the upper bound below for all three sizes. On the rectangular hyperbola $xy=1$, take both signs of four independent parameters. All possible additions lie on that same curve. The possible ninth sites form 19, 21, 23, 25 or 27 opposite pairs. Each ninth site admits exactly its opposite as a tenth, and no eleventh site is possible. An exact algebraic example has 23 pairs of extensions. More generally, 11 or more sites on any one rectangular hyperbola with no rainbow five have shape rank at most three.

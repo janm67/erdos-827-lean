@@ -1,0 +1,192 @@
+prime, projection, two-pair parameters 1000000009 (137, 173) (1427, 31513, 13711, 413)
+  counts by number of quartets {1: 52, 2: 36, 4: 2}
+  tests, pairs, zero resultants 88 2436 0
+  covers by size {2: 162, 3: 40, 4: 21}
+  covers rejected for three completions, refined on chart 4 1
+  projected roots 704
+  removed by transverse comparison {'mate': 2, 'nonreal': 2}
+  orbits by degree {1: 215, 2: 146, 3: 21, 4: 25, 6: 5}
+  circle tests (representatives, total) 1648 2800
+  compatible discrete/circle pairs 0
+  candidates 700
+  unordered pairs, shifts tested 244650 101624
+  passing pairs (all opposite in the residue field) 26
+one-pair parameters (1427, 31513, 13711, 437)
+one pair product 773275269
+  quartets 8
+  tests, pairs, zero resultants 164 11302 18
+  covers by size {4: 36}
+  removed by transverse comparison {}
+  orbits by degree {1: 24, 2: 18}
+  candidates 60
+  unordered pairs, shifts tested 1770 1032
+  passing pairs (all opposite in the residue field) 0
+one pair common 99583431
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {2: 2, 4: 3}
+  candidates 16
+  unordered pairs, shifts tested 120 37
+  passing pairs (all opposite in the residue field) 0
+one pair common 395041452
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {2: 2, 4: 3}
+  candidates 16
+  unordered pairs, shifts tested 120 37
+  passing pairs (all opposite in the residue field) 0
+one pair common 604958557
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {1: 4, 2: 4, 4: 1}
+  candidates 16
+  unordered pairs, shifts tested 120 53
+  passing pairs (all opposite in the residue field) 0
+one pair common 900416578
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {1: 4, 2: 4, 4: 1}
+  candidates 16
+  unordered pairs, shifts tested 120 53
+  passing pairs (all opposite in the residue field) 0
+one pair private 304782985
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+one pair private 452678895
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+one pair private 547321114
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+one pair private 695217024
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+All checks passed.
+prime, projection, two-pair parameters 998244353 (271, 379) (239, 13719, 911, 5002)
+  counts by number of quartets {1: 52, 2: 36, 4: 2}
+  tests, pairs, zero resultants 88 2436 0
+  covers by size {2: 162, 3: 40, 4: 21}
+  covers rejected for three completions, refined on chart 4 1
+  projected roots 704
+  removed by transverse comparison {'mate': 2, 'nonreal': 2}
+  orbits by degree {1: 175, 2: 168, 3: 19, 4: 18, 6: 10}
+  circle tests (representatives, total) 1560 2800
+  compatible discrete/circle pairs 0
+  candidates 700
+  unordered pairs, shifts tested 244650 96483
+  passing pairs (all opposite in the residue field) 26
+one-pair parameters (239, 13719, 911, 5020)
+one pair product 128272755
+  quartets 8
+  tests, pairs, zero resultants 164 11302 18
+  covers by size {4: 36}
+  removed by transverse comparison {}
+  orbits by degree {1: 28, 2: 16}
+  candidates 60
+  unordered pairs, shifts tested 1770 1082
+  passing pairs (all opposite in the residue field) 0
+one pair common 144305315
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {1: 12, 2: 2}
+  candidates 16
+  unordered pairs, shifts tested 120 94
+  passing pairs (all opposite in the residue field) 0
+one pair common 173662940
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {1: 8, 2: 2, 4: 1}
+  candidates 16
+  unordered pairs, shifts tested 120 63
+  passing pairs (all opposite in the residue field) 0
+one pair common 824581413
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {1: 8, 2: 4}
+  candidates 16
+  unordered pairs, shifts tested 120 76
+  passing pairs (all opposite in the residue field) 0
+one pair common 853939038
+  quartets 9
+  tests, pairs, zero resultants 195 15834 16
+  covers by size {5: 18, 6: 48, 7: 12}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {1: 8, 2: 4}
+  candidates 16
+  unordered pairs, shifts tested 120 76
+  passing pairs (all opposite in the residue field) 0
+one pair private 157665257
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+one pair private 227270906
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+one pair private 770973447
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+one pair private 840579096
+  quartets 9
+  tests, pairs, zero resultants 195 15834 13
+  covers by size {4: 8, 5: 32, 6: 30, 7: 6}
+  removed by transverse comparison {'mate': 4}
+  orbits by degree {}
+  candidates 0
+  unordered pairs, shifts tested 0 0
+  passing pairs (all opposite in the residue field) 0
+All checks passed.
