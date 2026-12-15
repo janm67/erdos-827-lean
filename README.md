@@ -4,6 +4,12 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Common factors and reconstruction from four sites
+
+[The simultaneous polynomial test](SideFactors.md) gives a quintic common to all 666 side products. Its square divides at least 636 of them. The center polynomial detects each full squared radius with multiplicity two, with a possible simple root at a tangent. The same triangle incidences give a reconstruction from four sites and a dimension bound of seven up to similarity at 5,221 collisions.
+
+[SideFactors.lean](SideFactors.lean) checks the common factor theorem from the full-site cap. [Reconstruction.lean](Reconstruction.lean) checks supporting algebra and counts for the written arguments. [SideFactors.py](SideFactors.py) provides exact tests and a reconstruction example.
+
 ## Five radii and seven common full sites
 
 [The simultaneous condition at 5,221 collisions](FiveRadii.md) strengthens the previous one-radius result. A counterexample at this count needs five distinct radii with 31 full sites each, sharing at least seven full sites. [FiveRadii.lean](FiveRadii.lean) proves this from the geometric cap.
