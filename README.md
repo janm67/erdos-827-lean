@@ -4,11 +4,17 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Four parameters from eight sites onward
+
+[The seven-site extension theorem](SevenExtension.md) gives a family of seven sites with five independent shape parameters. From eight sites onward, every configuration with no rainbow five has at most **four** independent parameters after normalization. The earlier cyclic six-site family itself cannot extend to seven at full rank. For 37 sites the four-parameter bound applies at every collision count, and at 5,221 collisions even the five normalized squared radii must be algebraically dependent.
+
+This is a computer-assisted proof. [SevenExtension.py](SevenExtension.py) computes the compatibility graphs with exact finite-field arithmetic. [Two runs](SevenExtension.txt) give the same candidate and edge counts. [SevenExtension.lean](SevenExtension.lean) checks supporting algebra, a seven-site example and the graph certificates for the first run. The specialization argument is written.
+
 ## Five parameters for sets with no rainbow five
 
 [The dimension bound](FiveParameters.md) applies at every collision count. For any finite set in general position in which every five sites contain a repeat, the coordinates have transcendence degree at most nine over the rationals, or five after normalizing two sites. At least two entries in the seven-parameter reconstruction below are algebraic over the rest. A six-site family attains the five-parameter bound.
 
-When a normalized five-site subset already has transcendence degree five, every further site belongs to a common list of at most 12,996 candidates. Whether enough compatible candidates exist for 37 sites remains open. [FiveParameters.lean](FiveParameters.lean) checks supporting algebra and finite arguments for the written proof. [FiveParameters.py](FiveParameters.py) verifies the example and tests the polynomial conditions exactly.
+When a normalized five-site subset already has transcendence degree five, every further site belongs to a common list of at most 12,996 candidates. The seven-site extension theorem above shows that at most two of these candidates can coexist in a valid extension. [FiveParameters.lean](FiveParameters.lean) checks supporting algebra and finite arguments for the written proof. [FiveParameters.py](FiveParameters.py) verifies the example and tests the polynomial conditions exactly.
 
 ## Common factors and reconstruction from four sites
 

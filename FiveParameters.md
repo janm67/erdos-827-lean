@@ -14,6 +14,8 @@ Here the $s_i$ are normalized squared radii and $c,d$ complete the normalized ba
 
 The proof uses the repeat in every five-set. It needs no collision count. It gives neither a fixed pair of entries to eliminate in all cases nor a bound of five on the number of sites. The existence of a 37-site example remains open in this work.
 
+**Subsequent result.** [The extension argument](SevenExtension.md) shows that the bound of five is attained for seven sites. Eight or more sites force the normalized bound down to four.
+
 ## 1. Choosing independent sites
 
 Let $d$ be the transcendence degree of the coordinates. Choose a largest set $A$ of $k$ sites whose $2k$ coordinates are jointly algebraically independent over $\mathbb Q$. Call its members **anchors**.

@@ -1,0 +1,38 @@
+Prime 1000000009
+Support size 4
+  tests, pairs, zero resultants 118 4537 3
+  covers by size {2: 108, 3: 35, 4: 10}
+  irreducible factors, roots 270 483
+  removed, vertices 0 483
+  representative comparisons, compatible 43688 13
+  distinct unordered pairs, compatible 116403 29
+  orbit graph edges [((1, 11), (1, 103)), ((1, 43), (1, 84)), ((1, 43), (1, 103)), ((1, 43), (1, 112)), ((1, 43), (2, 15)), ((1, 43), (2, 70)), ((1, 43), (2, 88)), ((1, 43), (4, 7)), ((1, 73), (1, 103)), ((1, 103), (4, 1)), ((1, 103), (6, 1)), ((2, 7), (2, 35)), ((2, 34), (2, 84))]
+  no triangle, no cyclic six-site extension
+Support size 5
+  tests, pairs, zero resultants 135 6570 10
+  covers by size {3: 27, 4: 32, 5: 18}
+  irreducible factors, roots 53 99
+  removed, vertices 1 98
+  representative comparisons, compatible 1738 5
+  distinct unordered pairs, compatible 4753 5
+  orbit graph edges [((1, 3), (1, 24)), ((1, 4), (1, 19)), ((1, 6), (1, 22)), ((1, 8), (1, 11)), ((2, 4), (2, 4))]
+  no triangle, no cyclic six-site extension
+Prime 998244353
+Support size 4
+  tests, pairs, zero resultants 118 4537 3
+  covers by size {2: 108, 3: 35, 4: 10}
+  irreducible factors, roots 265 483
+  removed, vertices 0 483
+  representative comparisons, compatible 41736 11
+  distinct unordered pairs, compatible 116403 29
+  orbit graph edges [((1, 5), (1, 12)), ((1, 7), (1, 12)), ((1, 7), (2, 58)), ((1, 7), (4, 6)), ((1, 7), (6, 2)), ((1, 12), (2, 7)), ((1, 12), (4, 7)), ((1, 12), (5, 0)), ((2, 15), (2, 15)), ((2, 41), (2, 89)), ((2, 52), (2, 52))]
+  no triangle, no cyclic six-site extension
+Support size 5
+  tests, pairs, zero resultants 135 6570 10
+  covers by size {3: 27, 4: 32, 5: 18}
+  irreducible factors, roots 63 99
+  removed, vertices 1 98
+  representative comparisons, compatible 2087 5
+  distinct unordered pairs, compatible 4753 5
+  orbit graph edges [((1, 2), (1, 22)), ((1, 3), (1, 15)), ((1, 9), (1, 16)), ((1, 12), (1, 30)), ((1, 19), (1, 20))]
+  no triangle, no cyclic six-site extension
