@@ -4,6 +4,12 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Five parameters for sets with no rainbow five
+
+[The dimension bound](FiveParameters.md) applies at every collision count. For any finite set in general position in which every five sites contain a repeat, the coordinates have transcendence degree at most nine over the rationals, or five after normalizing two sites. At least two entries in the seven-parameter reconstruction below are algebraic over the rest. A six-site family attains the five-parameter bound.
+
+When a normalized five-site subset already has transcendence degree five, every further site belongs to a common list of at most 12,996 candidates. Whether enough compatible candidates exist for 37 sites remains open. [FiveParameters.lean](FiveParameters.lean) checks supporting algebra and finite arguments for the written proof. [FiveParameters.py](FiveParameters.py) verifies the example and tests the polynomial conditions exactly.
+
 ## Common factors and reconstruction from four sites
 
 [The simultaneous polynomial test](SideFactors.md) gives a quintic common to all 666 side products. Its square divides at least 636 of them. The center polynomial detects each full squared radius with multiplicity two, with a possible simple root at a tangent. The same triangle incidences give a reconstruction from four sites and a dimension bound of seven up to similarity at 5,221 collisions.
