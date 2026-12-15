@@ -4,6 +4,12 @@ This repository studies the five-point case of [Erdős problem 827](https://www.
 
 **Partial results.** The proofs constrain a hypothetical counterexample. They do not prove the full 37-point statement. The finite examples test additional assumptions and do not supply a geometric counterexample.
 
+## Completion pairs form a matching from ten sites onward
+
+[The matching theorem](Matching.md) concerns any five-site subset of shape rank four. Join two sites if they complete some common side among the other three sites to triangles of equal radius. In a set of at least ten sites with no rainbow five, each site of this subset has at most one partner. For an independent quartet, every outside site gives either an empty comparison matrix, one marked cell, or a full row. At eleven sites there can be at most one full row.
+
+[Matching.lean](Matching.lean) checks four weighted graph certificates, supporting identities and the combinatorial implications. [Matching.py](Matching.py) computes the graphs using the earlier verifiers, with [Matching.txt](Matching.txt) recording the results. The geometric reduction and specialization argument remain written proofs.
+
 ## An independent quartet and a five-site limit on its hyperbola
 
 [The new extension argument](TwoPairs.md) shows that every set of shape rank four with no rainbow five contains a quartet of shape rank four. Each such quartet determines a unique rectangular hyperbola. **If six sites lie on this curve, the entire set has at most ten sites**, including any points off the curve. This covers two complete opposite pairs with two singles and one complete pair with four singles. The [equal-radius test](TwoPairs.md#8-a-test-using-just-equal-radii) expresses a consequence using only triangle comparisons.
